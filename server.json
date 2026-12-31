@@ -14,5 +14,35 @@
   "repository": {
     "url": "https://github.com/HelveticaLake/epkify-mcp",
     "source": "github"
+  },
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "consequentialTools": {
+        "publish_epk": {
+          "description": "Makes the selected press kit public so anyone can view it at its EPKify web address.",
+          "confirmation": "The assistant asks the user to confirm the specific press kit and action before proceeding. The server itself does not prompt the user."
+        },
+        "delete_epk": {
+          "description": "Permanently deletes the selected press kit and removes its public page if it was published. This cannot be undone. The call also requires `confirm: true`.",
+          "confirmation": "The assistant asks the user to confirm the specific press kit and action before proceeding. The server itself does not prompt the user."
+        },
+        "create_epk": {
+          "description": "Creates a press kit, which is private by default. Setting its visibility to public publishes it immediately. It can also create a password-protected or unlisted kit.",
+          "confirmation": "The assistant asks the user to confirm the specific press kit and action before proceeding. The server itself does not prompt the user."
+        },
+        "update_epk": {
+          "description": "Overwrites or clears saved content, which cannot be restored. It can publish or unpublish a kit, change who can view it, and add or remove password protection.",
+          "confirmation": "The assistant asks the user to confirm the specific press kit and action before proceeding. The server itself does not prompt the user."
+        },
+        "save_epk_basics": {
+          "description": "Saves the artist name, description of their sound, city, and booking email. It overwrites the existing name and booking email when new values are supplied, and changes to a published kit can appear on its public page.",
+          "confirmation": "The assistant asks the user to confirm the specific press kit and action before proceeding. The server itself does not prompt the user."
+        },
+        "update_epk_photos": {
+          "description": "Changes the cover photo or permanently deletes selected photos from the kit and from storage. Deleted photos cannot be restored.",
+          "confirmation": "The assistant asks the user to confirm the specific press kit and action before proceeding. The server itself does not prompt the user."
+        }
+      }
+    }
   }
 }

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "epkify": {
+      "type": "http",
+      "url": "https://epkify.com/api/mcp/mcp"
+    }
+  }
+}
